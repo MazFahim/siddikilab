@@ -1,8 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import { lab } from '../data/lab';
+import { u } from '../lib/url';
 // Text below is verbatim from the Opportunities section of the content document.
 const mailto = `mailto:${lab.email}`;
+// Buttons open the contact form with the topic pre-selected (mailto: links need a desktop email app to work).
+const form = (topic: string) => u(`contact?topic=${encodeURIComponent(topic)}#contact-form`);
 ---
 <Base title="Opportunities" description="Join the Siddiki Lab: MS/PhD positions, research assistants, summer interns and postdocs.">
   <header class="page-head">
@@ -14,21 +17,21 @@ const mailto = `mailto:${lab.email}`;
   </header>
 
   <section class="section">
-    <div class="wrap grid grid-3">
+    <div class="wrap grid grid-3 cards-bottom">
       <article class="card">
         <h3>Prospective Students</h3>
         <p>If you are interested in joining our lab, please reach out to <a href={mailto}>{lab.email}</a> with the subject header “Prospective Student [MS/PHD]”, depending on what program you are interested in. Please keep your email length to 1-2 paragraphs, and consider reading over our recent publications and discussing what kind of work you find interesting.</p>
-        <a class="btn ghost" href={`${mailto}?subject=${encodeURIComponent('Prospective Student [MS/PHD]')}`}>Email the lab</a>
+        <a class="btn ghost" href={form('Prospective student (MS/PhD)')}>Send a message</a>
       </article>
       <article class="card">
         <h3>Summer Interns</h3>
         <p>Several summer Interns (extendable to one year) are available in our lab: Please send an email with your CV and cover letter to <a href={mailto}>{lab.email}</a> if interested. (open for summer 2027).</p>
-        <a class="btn ghost" href={mailto}>Email the lab</a>
+        <a class="btn ghost" href={form('Summer internship')}>Send a message</a>
       </article>
       <article class="card">
         <h3>Research Assistants</h3>
         <p>Multiple research assistant positions (we extended it to 4 positions) are available to CVASU students to join our lab.</p>
-        <a class="btn ghost" href={mailto}>Email the lab</a>
+        <a class="btn ghost" href={form('Research assistant position')}>Send a message</a>
       </article>
     </div>
   </section>

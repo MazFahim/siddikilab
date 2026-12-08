@@ -30,6 +30,10 @@ const topics = ['Prospective student (MS/PhD)', 'Summer internship', 'Research a
   const form = document.getElementById('contact-form') as HTMLFormElement;
   const status = form.querySelector('.status') as HTMLElement;
   const btn = form.querySelector('button') as HTMLButtonElement;
+  // Pre-select the topic when arriving from a button such as /contact?topic=Summer%20internship
+  const topic = new URLSearchParams(location.search).get('topic');
+  const select = form.querySelector('select[name="topic"]') as HTMLSelectElement;
+  if (topic && [...select.options].some((o) => o.value === topic)) select.value = topic;
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (form.dataset.configured !== 'yes') {
