@@ -1,8 +1,8 @@
 ---
 // Contact form, sent through Web3Forms (free; works on static hosting such as GitHub Pages).
-// Setup: get an access key at https://web3forms.com using the email that should receive messages,
-// then set PUBLIC_WEB3FORMS_KEY in site/.env (local) and in the GitHub Pages build settings.
-const accessKey = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
+// The access key is set in src/data/lab.ts (formKey). PUBLIC_WEB3FORMS_KEY in site/.env overrides it.
+import { lab } from '../data/lab';
+const accessKey = import.meta.env.PUBLIC_WEB3FORMS_KEY || lab.formKey || '';
 const topics = ['Prospective student (MS/PhD)', 'Summer internship', 'Research assistant position', 'Joining a lab meeting', 'Our services', 'Visiting the lab', 'Other'];
 ---
 <form class="contact-form card" id="contact-form" action="https://api.web3forms.com/submit" method="POST" data-configured={accessKey ? 'yes' : 'no'}>

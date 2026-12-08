@@ -22,5 +22,5 @@ npm run dev
 Open http://localhost:4321
 
 ## Contact form
-Uses [Web3Forms](https://web3forms.com). Put the access key in `site/.env` as `PUBLIC_WEB3FORMS_KEY=...` for local use,
-and in the GitHub repo under Settings → Secrets and variables → Actions as `PUBLIC_WEB3FORMS_KEY`.
+Uses [Web3Forms](https://web3forms.com). Messages go to the inbox linked to the access key `formKey` in `site/src/data/lab.ts`.
+To send messages to a different inbox, create a new form on Web3Forms with that email and replace the key.

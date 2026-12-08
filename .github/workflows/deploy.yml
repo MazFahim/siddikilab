@@ -17,9 +17,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      # Optional: contact form key. Add it under Settings > Secrets and variables > Actions.
-      PUBLIC_WEB3FORMS_KEY: ${{ secrets.PUBLIC_WEB3FORMS_KEY }}
     steps:
       - uses: actions/checkout@v7
       - uses: withastro/action@v6

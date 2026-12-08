@@ -10,6 +10,9 @@ export const lab = {
   email: 'zsiddiki@gmail.com',
   phone: '+88 0171 771 8884',
   address: 'Zakir Hossain Road, Khulshi, Chittagong-4225, Bangladesh',
+  // Web3Forms access key for the contact form; messages go to the professor's inbox.
+  // Public by design (it is visible in the page source), so it is safe to keep here.
+  formKey: '8452fbf1-d1fb-4c21-8789-7446d7104ccd',
 };
 
 // Verbatim from the About section of the content document.
