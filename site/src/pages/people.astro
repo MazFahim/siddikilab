@@ -60,7 +60,6 @@ const collaborators = projects.filter((p) => p.collaborators).map((p) => ({ who:
     <div class="wrap">
       <p class="eyebrow">Graduate students</p>
       <h2>Current thesis students</h2>
-      <p class="muted">Also supervised by Prof. Siddiki (from his CV).</p>
       <ul class="list-plain alumni" style="margin-top:1rem">
         {cv.ongoingStudents.map((s) => <li><span><b>{s.name}</b><br /><span class="muted">{s.years}</span></span><span>{s.thesis}</span></li>)}
       </ul>
