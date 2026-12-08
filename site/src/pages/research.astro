@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import { projects } from '../data/lab';
+const tags = [...new Set(projects.flatMap((p) => p.tags))].sort();
+---
+<Base title="Research" description="Ongoing research projects of the Siddiki Lab: genomics, metagenomics, vectors, diagnostics, vaccines and conservation.">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Research</p>
+      <h1>Ongoing research projects</h1>
+      <p class="lead">{projects.length} ongoing projects. Filter by topic below.</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:2rem">
+    <div class="wrap">
+      <div class="filter-bar" role="group" aria-label="Filter projects by topic">
+        <button type="button" aria-pressed="true" data-tag="all">All</button>
+        {tags.map((t) => <button type="button" aria-pressed="false" data-tag={t}>{t}</button>)}
+      </div>
+      <div class="narrow" style="margin-left:0;width:min(900px,100%)">
+        {projects.map((p) => (
+          <article class="project" id={`p${p.n}`} data-tags={p.tags.join('|')}>
+            <div class="num">{String(p.n).padStart(2, '0')}</div>
+            <div>
+              <p style="margin-bottom:.5rem">{p.tags.map((t) => <span class="tag">{t}</span>)}</p>
+              <h2>{p.heading}</h2>
+              <dl>
+                <dt>Focus Area</dt><dd>{p.focus}</dd>
+                {p.collaborators && <><dt>{p.collabLabel}</dt><dd>{p.collaborators}</dd></>}
+              </dl>
+              <p style="margin:0;color:var(--ink-2)">{p.description}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const btns = document.querySelectorAll<HTMLButtonElement>('.filter-bar button');
+    const items = document.querySelectorAll<HTMLElement>('.project');
+    btns.forEach((b) => b.addEventListener('click', () => {
+      btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      const t = b.dataset.tag!;
+      items.forEach((el) => { el.hidden = t !== 'all' && !el.dataset.tags!.split('|').includes(t); });
+    }));
+  </script>
+</Base>

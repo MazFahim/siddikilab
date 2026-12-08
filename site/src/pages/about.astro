@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import { lab, about, capabilities, milestones } from '../data/lab';
+import { u } from '../lib/url';
+---
+<Base title="About">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">About</p>
+      <h1>About the Research Group</h1>
+      <p class="lead">{lab.longName} · {lab.dept}, {lab.university}</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap split" style="align-items:start">
+      <div>
+        {about.map((p, i) => <p class={i === 0 ? 'lead' : ''}>{p}</p>)}
+      </div>
+      <div>
+        <img class="rounded-img" src={u('images/campus.jpg')} alt="CVASU campus" loading="lazy" />
+        <div class="card" style="margin-top:1.25rem">
+          <h3>Core capabilities</h3>
+          <ul class="chips" style="margin-top:.75rem">{capabilities.map((c) => <li>{c}</li>)}</ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <p class="eyebrow">Milestones</p>
+      <h2>Highlights</h2>
+      <div class="grid grid-4" style="margin-top:1.5rem">
+        {milestones.map((m) => (
+          <div class="card milestone"><p class="yr">{m.year}</p><h3>{m.title}</h3><p class="muted" style="margin:0;font-size:.93rem">{m.text}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

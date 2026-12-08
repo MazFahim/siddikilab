@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import { media } from '../data/lab';
+import cv from '../data/cv.json';
+import { u } from '../lib/url';
+---
+<Base title="News" description="Media coverage, workshops and training led by the Siddiki Lab.">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">News</p>
+      <h1>News, media & workshops</h1>
+      <p class="lead">Our work in the press, and the training workshops we have run.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>In the media</h2>
+      <div class="grid grid-3" style="margin-top:1.5rem">
+        {media.map((m) => (
+          <a class="card media-card" href={u(m.image)} target="_blank" rel="noopener" style="text-decoration:none;color:inherit">
+            <div class="thumb"><img src={u(m.image)} alt={`${m.outlet} article`} loading="lazy" /></div>
+            <div class="body">
+              <p class="meta">{m.outlet} · {m.date}</p>
+              <h3 lang={m.lang}>{m.title}</h3>
+              <p class="muted" style="font-size:.92rem;margin:0">{m.summary}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <h2>Workshops & training</h2>
+      <p class="muted">Hands-on workshops and training led by Prof. Siddiki and the Genomics Research Group.</p>
+      <ul class="list-plain" style="margin-top:1rem;max-width:900px">
+        {cv.workshops.map((w) => <li style="font-size:.95rem">{w}</li>)}
+      </ul>
+    </div>
+  </section>
+</Base>

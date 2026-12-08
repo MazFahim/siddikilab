@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { lab } from '../data/lab';
+// Text below is verbatim from the Opportunities section of the content document.
+const mailto = `mailto:${lab.email}`;
+---
+<Base title="Opportunities" description="Join the Siddiki Lab: MS/PhD positions, research assistants, summer interns and postdocs.">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Opportunities</p>
+      <h1>Opportunities</h1>
+      <p class="lead">We are looking for postdocs, graduate, and undergraduate level students to join our team. Please contact <a href={mailto}>{lab.email}</a> if you are interested. Please request to arrange a visit or meeting if you are already at the CVASU!</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap grid grid-3">
+      <article class="card">
+        <h3>Prospective Students</h3>
+        <p>If you are interested in joining our lab, please reach out to <a href={mailto}>{lab.email}</a> with the subject header “Prospective Student [MS/PHD]”, depending on what program you are interested in. Please keep your email length to 1-2 paragraphs, and consider reading over our recent publications and discussing what kind of work you find interesting.</p>
+        <a class="btn ghost" href={`${mailto}?subject=${encodeURIComponent('Prospective Student [MS/PHD]')}`}>Email the lab</a>
+      </article>
+      <article class="card">
+        <h3>Summer Interns</h3>
+        <p>Several summer Interns (extendable to one year) are available in our lab: Please send an email with your CV and cover letter to <a href={mailto}>{lab.email}</a> if interested. (open for summer 2027).</p>
+        <a class="btn ghost" href={mailto}>Email the lab</a>
+      </article>
+      <article class="card">
+        <h3>Research Assistants</h3>
+        <p>Multiple research assistant positions (we extended it to 4 positions) are available to CVASU students to join our lab.</p>
+        <a class="btn ghost" href={mailto}>Email the lab</a>
+      </article>
+    </div>
+  </section>
+</Base>

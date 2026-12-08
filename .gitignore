@@ -1,0 +1,17 @@
+# Private source material from the professor (CV etc.): never publish
+Provided Contents/
+_extract/
+
+# Local tool settings
+.claude/
+
+# Build output and dependencies
+node_modules/
+site/node_modules/
+site/dist/
+site/.astro/
+.env
+site/.env
+
+# Internal review notes for the professor (not for the public repo)
+CONTENT-REVIEW.md

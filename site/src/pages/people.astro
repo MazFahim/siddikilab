@@ -1,0 +1,105 @@
+---
+import Base from '../layouts/Base.astro';
+import { pi, members, projects, acknowledgements, partnerLogos } from '../data/lab';
+import cv from '../data/cv.json';
+import { u } from '../lib/url';
+
+const collaborators = projects.filter((p) => p.collaborators).map((p) => ({ who: p.collaborators!, on: p.title }));
+---
+<Base title="People" description="The team of the Siddiki Lab, Genomics Research Group, CVASU.">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">People</p>
+      <h1>Our team</h1>
+      <p class="lead">Veterinarians, microbiologists, zoologists and bioinformaticians working together.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap pi">
+      <img src={u(pi.photo)} alt={pi.name} />
+      <div>
+        <p class="eyebrow">Principal investigator</p>
+        <h2 style="margin-bottom:.2rem">{pi.name}</h2>
+        <p class="muted">{pi.role}</p>
+        {pi.bio.map((p) => <p>{p}</p>)}
+        <div class="grid grid-2" style="margin-top:1.5rem;gap:2rem">
+          <div>
+            <h3>Education</h3>
+            <ul class="list-plain">{pi.education.map((e) => <li><b>{e.degree}</b><br /><span class="muted">{e.where}, {e.year}</span></li>)}</ul>
+          </div>
+          <div>
+            <h3>Fellowships</h3>
+            <ul class="list-plain">{pi.fellowships.map((f) => <li style="font-size:.93rem">{f}</li>)}</ul>
+          </div>
+        </div>
+        <div class="pi-links">{pi.links.map((l) => <a href={l.href} target="_blank" rel="noopener">{l.label}</a>)}</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <p class="eyebrow">Lab members</p>
+      <h2>Researchers & students</h2>
+      <div class="grid grid-4" style="margin-top:1.5rem">
+        {members.map((m) => (
+          <article class="card person">
+            <img src={u(`images/people/${m.slug}.jpg`)} alt={m.name} loading="lazy" />
+            <h3>{m.name}</h3>
+            <p class="role">{m.role}</p>
+            <p class="deg">{m.degree}</p>
+            <p class="work"><b>Working on:</b> {m.work}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">Graduate students</p>
+      <h2>Current thesis students</h2>
+      <p class="muted">Also supervised by Prof. Siddiki (from his CV).</p>
+      <ul class="list-plain alumni" style="margin-top:1rem">
+        {cv.ongoingStudents.map((s) => <li><span><b>{s.name}</b><br /><span class="muted">{s.years}</span></span><span>{s.thesis}</span></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <p class="eyebrow">Collaborators</p>
+      <h2>Research partners</h2>
+      <div class="grid grid-2" style="margin-top:1.5rem">
+        {collaborators.map((c) => <div class="card"><p style="margin-bottom:.4rem;font-weight:600">{c.who}</p><p class="muted" style="margin:0;font-size:.9rem">{c.on}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">Alumni</p>
+      <h2>Former students</h2>
+      <h3 style="margin-top:1.5rem">PhD</h3>
+      <ul class="list-plain alumni">
+        {cv.alumniPhd.map((s) => <li><span><b>{s.name}</b><br /><span class="muted">{s.years}</span></span><span>{s.thesis}</span></li>)}
+      </ul>
+      <details style="margin-top:2rem">
+        <summary style="cursor:pointer;font-family:var(--serif);font-size:1.2rem;font-weight:600">MS / MPH ({cv.alumniMs.length})</summary>
+        <ul class="list-plain alumni" style="margin-top:1rem">
+          {cv.alumniMs.map((s) => <li><span><b>{s.name}</b><br /><span class="muted">{s.years}</span></span><span>{s.thesis}</span></li>)}
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <p class="eyebrow">Acknowledgements</p>
+      <h2>With thanks to</h2>
+      <ul class="list-plain" style="margin:1rem 0 2rem;max-width:760px">{acknowledgements.map((a) => <li>{a}</li>)}</ul>
+      <div class="logos">{partnerLogos.map((l) => <img src={u(l.src)} alt={l.alt} loading="lazy" />)}</div>
+    </div>
+  </section>
+</Base>

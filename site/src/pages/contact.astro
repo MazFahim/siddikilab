@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import { lab } from '../data/lab';
+import ContactForm from '../components/ContactForm.astro';
+---
+<Base title="Contact" description="Contact the Siddiki Lab at CVASU, Chattogram.">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h1>Contact</h1>
+      <p class="lead">Please feel free to write us about opportunities, question about software, visiting us and more.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap split" style="align-items:stretch">
+      <div>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <div><b>Email</b><br /><a href={`mailto:${lab.email}`}>{lab.email}</a></div>
+        </div>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          <div><b>Phone</b><br /><a href={`tel:${lab.phone.replace(/\s/g, '')}`}>{lab.phone}</a></div>
+        </div>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <div><b>Address</b><br />{lab.longName}, {lab.dept}<br />{lab.university}<br />{lab.address}</div>
+        </div>
+        <div class="card" style="margin-top:1.5rem">
+          <p style="margin:0 0 .5rem">If you’re interested in joining a lab meeting to learn about our research, please email <a href={`mailto:${lab.email}`}>{lab.email}</a></p>
+          <p style="margin:0">If you’re interested in further information regarding our services, please email <a href={`mailto:${lab.email}`}>{lab.email}</a></p>
+        </div>
+      </div>
+      <iframe class="map" title="Map of CVASU, Khulshi, Chattogram" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Chattogram+Veterinary+and+Animal+Sciences+University,+Khulshi&output=embed"></iframe>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="narrow">
+      <h2>Send us a message</h2>
+      <p class="muted">Or email us directly at <a href={`mailto:${lab.email}`}>{lab.email}</a>.</p>
+      <ContactForm />
+    </div>
+  </section>
+</Base>

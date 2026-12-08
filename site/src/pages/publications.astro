@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import data from '../data/publications.json';
+import { pi } from '../data/lab';
+
+const years = [...new Set(data.articles.map((p) => p.year))].sort((a, b) => b - a);
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const hl = (t: string) => esc(t).replace(/(AMAMZ? ?Siddiki|AMAM Zonaed Siddiki|Siddiki AZ?|Siddiki, A\.?M\.?A\.?M\.?Z\.?)/g, '<mark>$1</mark>');
+const scholar = pi.links.find((l) => l.label === 'Google Scholar')!.href;
+---
+<Base title="Publications" description="Selected publications of Prof. AMAM Zonaed Siddiki and the Genomics Research Group, CVASU.">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Publications</p>
+      <h1>Selected publications</h1>
+      <p class="lead">{data.articles.length} journal articles, {data.chapters.length} book chapters, and {data.underReview.length} manuscripts under review. For the full, up-to-date list see <a href={scholar} target="_blank" rel="noopener">Google Scholar</a>.</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:2rem">
+    <div class="wrap">
+      <div class="pub-tools">
+        <input type="search" id="q" placeholder="Search by title, author, journal or year…" aria-label="Search publications" />
+        <span class="muted" id="count" aria-live="polite"></span>
+      </div>
+
+      {years.map((y) => (
+        <div class="pub-year" data-year>
+          <h2>{y}</h2>
+          <div>
+            {data.articles.filter((p) => p.year === y).map((p) => (
+              <p class="pub"><span set:html={hl(p.text)} />{p.url && <a href={p.url} target="_blank" rel="noopener">Link ↗</a>}</p>
+            ))}
+          </div>
+        </div>
+      ))}
+
+      <div class="pub-year" data-year>
+        <h2 style="font-size:1.15rem">Book chapters</h2>
+        <div>{data.chapters.map((p) => <p class="pub" set:html={hl(p.text)} />)}</div>
+      </div>
+      <div class="pub-year" data-year>
+        <h2 style="font-size:1.15rem">Under review</h2>
+        <div>{data.underReview.map((p) => <p class="pub" set:html={hl(p.text)} />)}</div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const q = document.getElementById('q') as HTMLInputElement;
+    const count = document.getElementById('count')!;
+    const pubs = [...document.querySelectorAll<HTMLElement>('.pub')];
+    const groups = [...document.querySelectorAll<HTMLElement>('[data-year]')];
+    const run = () => {
+      const terms = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+      let n = 0;
+      pubs.forEach((p) => {
+        const txt = (p.closest('[data-year]')!.querySelector('h2')!.textContent + ' ' + p.textContent).toLowerCase();
+        const ok = terms.every((t) => txt.includes(t));
+        p.hidden = !ok; if (ok) n++;
+      });
+      groups.forEach((g) => { g.hidden = ![...g.querySelectorAll<HTMLElement>('.pub')].some((p) => !p.hidden); });
+      count.textContent = terms.length ? `${n} result${n === 1 ? '' : 's'}` : '';
+    };
+    q.addEventListener('input', run);
+  </script>
+</Base>

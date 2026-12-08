@@ -1,0 +1,71 @@
+---
+import '../styles/global.css';
+import { lab } from '../data/lab';
+
+interface Props { title?: string; description?: string; }
+const { title, description = `${lab.longName} at ${lab.university}. ${lab.tagline}.` } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const u = (p: string) => `${base}/${p.replace(/^\//, '')}`;
+const path = Astro.url.pathname.replace(base, '').replace(/\/$/, '') || '/';
+const nav = [
+  ['About', '/about'], ['Research', '/research'], ['People', '/people'], ['Publications', '/publications'],
+  ['News', '/news'], ['Opportunities', '/opportunities'], ['Contact', '/contact'],
+];
+const pageTitle = title ? `${title} · ${lab.name}` : `${lab.name} · ${lab.longName}, CVASU`;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={description} />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={new URL(u('images/campus.jpg'), Astro.site)} />
+  <link rel="icon" href={u('favicon.svg')} type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href={u('/')} aria-label={`${lab.name} home`}>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30"><path d="M10 3c0 7 12 9 12 16s-12 6-12 10M22 3c0 7-12 9-12 16s12 6 12 10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M12 8h8M11 13.5h10M11 18.5h10M12 24h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".55"/></svg>
+        </span>
+        <span class="brand-text"><strong>{lab.name}</strong><small>Genomics Research Group · CVASU</small></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" />
+      <label for="nav-toggle" class="nav-btn" aria-hidden="true"><span></span></label>
+      <nav class="site-nav" aria-label="Main">
+        {nav.map(([label, href]) => (
+          <a href={u(href)} aria-current={path === href ? 'page' : undefined}>{label}</a>
+        ))}
+      </nav>
+    </div>
+  </header>
+
+  <main id="main"><slot /></main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">{lab.name}</p>
+        <p>{lab.longName}<br />{lab.dept}<br />{lab.university}</p>
+      </div>
+      <div>
+        <p class="footer-h">Contact</p>
+        <p><a href={`mailto:${lab.email}`}>{lab.email}</a><br />{lab.phone}<br />{lab.address}</p>
+      </div>
+      <div>
+        <p class="footer-h">Explore</p>
+        <p class="footer-links">{nav.map(([label, href]) => <a href={u(href)}>{label}</a>)}</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">© {new Date().getFullYear()} {lab.name}, CVASU</div>
+  </footer>
+</body>
+</html>

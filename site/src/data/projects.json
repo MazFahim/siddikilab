@@ -1,0 +1,116 @@
+[
+ {
+  "n": 1,
+  "heading": "Conservation Genomics and Whole-Genome Characterization of the Endangered Ganges River Dolphin (Platanista gangetica) (in Collaboration with Monash University Malaysia)",
+  "focus": "Cetacean Conservation Genomics, Evolutionary Biology & Aquatic Biodiversity",
+  "collabLabel": "Collaborating Partners",
+  "collaborators": "Prof. Qasim Ayub, Genomics Facility, Monash University Malaysia, and the Halda River Research Laboratory (University of Chittagong)",
+  "description": "Conducted in collaboration with Prof. Qasim Ayub at Monash University Malaysia, this project utilizes high-throughput whole-genome sequencing, mitochondrial genome assembly, and comparative genomics to investigate the genetic diversity, population demography, inbreeding levels, and evolutionary adaptations of the endangered Ganges River dolphin (Platanista gangetica) inhabiting the Halda and Karnaphuli river systems of Bangladesh. Integrating genomic insights with riverine ecological assessments, the initiative establishes baseline genomic resources to guide evidence-based conservation strategies and habitat protection for freshwater cetaceans.",
+  "title": "Conservation Genomics and Whole-Genome Characterization of the Endangered Ganges River Dolphin (Platanista gangetica)",
+  "partner": "Monash University Malaysia"
+ },
+ {
+  "n": 2,
+  "heading": "Urban Aedes Mosquito and Dengue Vector Surveillance in Chattogram (in Collaboration with Médecins Sans Frontières – MSF Chittagong Urban Project)",
+  "focus": "Vector Entomology, Arbovirus Biosurveillance & Urban One Health",
+  "collabLabel": "Collaborating Partners",
+  "collaborators": "Médecins Sans Frontières (MSF) Chittagong Urban Project, Chattogram City Corporation (CCC), and the Divisional Health Office, Chattogram",
+  "description": "Conducted under a multi-institutional partnership involving CVASU, Médecins Sans Frontières (MSF), Chattogram City Corporation, and public health authorities, this urban surveillance initiative monitors Aedes mosquito larval indices, adult vector density, breeding habitat distribution, and dengue virus (DENV) circulation across high-risk wards of Chattogram city. Combining entomological field mapping with molecular species confirmation and arboviral screening, the project generates actionable epidemiological intelligence to guide targeted vector control, community intervention, and outbreak preparedness.",
+  "title": "Urban Aedes Mosquito and Dengue Vector Surveillance in Chattogram",
+  "partner": "Médecins Sans Frontières – MSF Chittagong Urban Project"
+ },
+ {
+  "n": 3,
+  "heading": "Tick Gut Microbiome Profiling and Vector–Pathogen–Symbiont Interactions (in Collaboration with BRAC University, Dhaka)",
+  "focus": "Vector Microbiomics, Metagenomics & Symbiont-Mediated Biocontrol",
+  "collabLabel": "Collaborating Institution",
+  "collaborators": "BRAC University, Dhaka, Bangladesh",
+  "description": "Conducted jointly with collaborators at BRAC University, Dhaka, this project applies high-throughput amplicon and shotgun metagenomic sequencing alongside bioinformatics pipelines to characterize the gut bacterial communities and endosymbionts of economically important ixodid ticks infesting livestock in Bangladesh. By investigating how tick gut microbial diversity, nutritional symbionts, and environmentally acquired bacteria interact with tick-borne hemoparasites (such as Anaplasma, Theileria, and Babesia), the study aims to uncover microbiome determinants of vector competence and identify novel symbiont-based biocontrol targets.",
+  "title": "Tick Gut Microbiome Profiling and Vector–Pathogen–Symbiont Interactions",
+  "partner": "BRAC University, Dhaka"
+ },
+ {
+  "n": 4,
+  "heading": "In Silico Multi-Epitope Vaccine Design and Immunoinformatics Against Nipah Virus (in Collaboration with Kagoshima University, Japan)",
+  "focus": "Computational Vaccinology, Structural Biology & Emerging Zoonotic Pathogens",
+  "collabLabel": "Collaborating Partner",
+  "collaborators": "Dr. Tofazzal Md. Rakib (Dr. TM Rakib), Kagoshima University, Japan",
+  "description": "Conducted in collaboration with Dr. TM Rakib at Kagoshima University, Japan, this project applies reverse vaccinology, immunoinformatics, and structural modeling pipelines to screen conserved structural and non-structural proteins of Nipah virus (NiV)—a high-priority zoonotic henipavirus endemic to Bangladesh—for potent cytotoxic T-lymphocyte (CTL), helper T-lymphocyte (HTL), and B-cell epitopes. Selected non-allergenic, antigenic epitopes are assembled into chimeric multi-epitope subunit vaccine constructs and evaluated via tertiary structure modeling, molecular docking with human and animal immune receptors (such as MHC alleles and Toll-like receptors), molecular dynamics simulations, in silico immune response simulations, and codon optimization for recombinant expression.",
+  "title": "In Silico Multi-Epitope Vaccine Design and Immunoinformatics Against Nipah Virus",
+  "partner": "Kagoshima University, Japan"
+ },
+ {
+  "n": 5,
+  "heading": "DNA Barcoding and Molecular Biodiversity Assessment of Coastal and Marine Fishes in the Bay of Bengal (in Collaboration with ICAR-Central Institute of Fisheries Education, India)",
+  "focus": "Marine Ichthyology, Molecular Taxonomy & Conservation Genetics",
+  "collabLabel": "Collaborating Partner",
+  "collaborators": "Dr. Mukunda Goswami, Principal Scientist & Head, Fish Genetics & Biotechnology Division, ICAR-Central Institute of Fisheries Education (ICAR-CIFE), Ministry of Agriculture & Farmers' Welfare, Government of India",
+  "description": "Conducted in collaboration with Dr. Mukunda Goswami at ICAR-CIFE, India, this project utilizes mitochondrial Cytochrome c Oxidase Subunit I (COI) DNA barcoding alongside morphological characterization to catalog fish species diversity along the Bay of Bengal coast. The initiative builds reference barcode libraries for commercially and ecologically important coastal, estuarine, and marine fishes, resolves cryptic species complexes, supports fisheries traceability and seafood authentication, and informs biodiversity conservation and sustainable coastal resource management.",
+  "title": "DNA Barcoding and Molecular Biodiversity Assessment of Coastal and Marine Fishes in the Bay of Bengal",
+  "partner": "ICAR-Central Institute of Fisheries Education, India"
+ },
+ {
+  "n": 6,
+  "heading": "Tick Cell Culture-Based Propagation and Vaccine/Diagnostic Development for Bovine Tick-Borne Hemoparasites (in Collaboration with Universiti Malaya, Malaysia)",
+  "focus": "Vector-Borne Parasitology, Cell Culture & Point-of-Care Diagnostics",
+  "collabLabel": "Collaborating Partner",
+  "collaborators": "Dr. Norhidayu Binti Sahimin (Dr. Ayu), Senior Lecturer & Researcher, Tropical Infectious Diseases Research & Education Centre (TIDREC) and Department of Parasitology, Faculty of Medicine, Universiti Malaya, Malaysia",
+  "description": "Conducted through the Insect Cell Culture Lab (ICCL) at CVASU in collaboration with Dr. Norhidayu Binti Sahimin (Dr. Ayu) at TIDREC and the Department of Parasitology, Universiti Malaya, this program establishes and maintains embryonic Ixodes scapularis tick cell lines (IDE-8 and ISE6) to propagate intracellular hemoparasites such as Theileria spp. and Anaplasma spp. in vitro. Building on multi-division epidemiological surveillance across Bangladesh and molecular characterization of outer membrane protein genes (omp7, omp8, AM854, and MSP5), the lab is developing cell-culture-derived vaccine candidates alongside recombinant antigen-based Lateral Flow Immunoassay (LFIA) rapid diagnostic strips for field-level screening of bovine anaplasmosis.",
+  "title": "Tick Cell Culture-Based Propagation and Vaccine/Diagnostic Development for Bovine Tick-Borne Hemoparasites",
+  "partner": "Universiti Malaya, Malaysia"
+ },
+ {
+  "n": 7,
+  "heading": "Point-of-Care Molecular and Lateral Flow Diagnostic Kits for Transboundary Livestock Diseases (PPR and FMDV) (in Collaboration with Bangladesh Livestock Research Institute – BLRI)",
+  "focus": "Translational Veterinary Diagnostics & Biosurveillance",
+  "collabLabel": "Collaborating Partner",
+  "collaborators": "Dr. Md. Shahin Alam (Employee ID: BLRI 0048), Principal Scientific Officer (PSO), Division of Animal Health, and Director (Lab-Incharge), SAARC Regional Leading Diagnostic Laboratory for Peste des Petits Ruminants (PPR), Bangladesh Livestock Research Institute (BLRI), Savar, Dhaka",
+  "description": "Conducted in collaboration with Dr. Md. Shahin Alam at BLRI, Savar, Dhaka, this project aims to reduce reliance on imported diagnostic reagents by designing and validating locally produced, rapid point-of-care lateral flow diagnostic kits and isothermal amplification assays (LAMP) for high-consequence viral diseases of livestock, specifically Peste des Petits Ruminants (PPR) and Foot-and-Mouth Disease Virus (FMDV serotypes O, A, and Asia-1). The project bridges immunoinformatics, recombinant protein expression, and colloidal gold assay optimization for rapid deployment by field veterinarians and livestock extension workers.",
+  "title": "Point-of-Care Molecular and Lateral Flow Diagnostic Kits for Transboundary Livestock Diseases (PPR and FMDV)",
+  "partner": "Bangladesh Livestock Research Institute – BLRI"
+ },
+ {
+  "n": 8,
+  "heading": "Whole-Genome, Mitogenome, and Evolutionary Genomics of Indigenous Livestock and Aquatic Biodiversity (in Collaboration with Gazipur Agricultural University – GAU)",
+  "focus": "Comparative Genomics, Conservation Genetics & Phylogeography",
+  "collabLabel": "Collaborating Partner",
+  "collaborators": "Dr. Md. Robiul Karim, Associate Professor, Department of Medicine, Faculty of Veterinary Medicine & Animal Science, Gazipur Agricultural University (GAU), Gazipur, Bangladesh",
+  "description": "Conducted in collaboration with Dr. Md. Robiul Karim at Gazipur Agricultural University (GAU), this initiative expands upon our landmark assembly and annotation of the Black Bengal goat (Capra hircus) genome to investigate whole-genome re-sequencing, genome-wide association signatures, and population structure across economically and ecologically vital fauna in Bangladesh. Current work encompasses Gayal (Bos frontalis) evolutionary genomics, transboundary phylogeography and genome sequencing of Halda River carps (such as Catla catla), and mitogenomic characterization of native ticks (e.g., Haemaphysalis bispinosa) and trematodes (Fasciola gigantica).",
+  "title": "Whole-Genome, Mitogenome, and Evolutionary Genomics of Indigenous Livestock and Aquatic Biodiversity",
+  "partner": "Gazipur Agricultural University – GAU"
+ },
+ {
+  "n": 9,
+  "heading": "Metagenomics, Microbiome Dynamics, and Resistome Surveillance Across One Health Interfaces (in Collaboration with Gazipur Agricultural University – GAU)",
+  "focus": "High-Throughput Sequencing, AMR Profiling & Microbial Ecology",
+  "collabLabel": "Collaborating Partner",
+  "collaborators": "Dr. M. Nazmul Hoque, Professor, Department of Gynecology, Obstetrics and Reproductive Health, Faculty of Veterinary Medicine and Animal Science, Gazipur Agricultural University (GAU), Gazipur, Bangladesh",
+  "description": "Conducted in collaboration with Dr. M. Nazmul Hoque at Gazipur Agricultural University (GAU), this project applies shotgun metagenomics, 16S rRNA amplicon sequencing, and bioinformatic pipelines to map microbial community shifts, functional pathways, and antimicrobial resistance (AMR) determinants across animal, food, and environmental ecosystems. Ongoing studies examine fecal bacteriome dynamics in neonatal calf diarrhea, milk microbiome signatures in bovine clinical mastitis, gut microbiomes of ectoparasites (such as cat fleas, Ctenocephalides felis), pathogen diversity in urban live bird markets, multidrug-resistant Escherichia coli in companion/pet birds, and microbial bioindicators in coastal and ship-dismantling zones of Chattogram.",
+  "title": "Metagenomics, Microbiome Dynamics, and Resistome Surveillance Across One Health Interfaces",
+  "partner": "Gazipur Agricultural University – GAU"
+ },
+ {
+  "n": 10,
+  "heading": "Community-Led Interventions to Address Antimicrobial Resistance (AMR) in Low-Resource Settings",
+  "focus": "One Health Implementation Science & Public Health",
+  "description": "Conducted in collaboration with national and international public health partners, this cluster-randomized implementation research project evaluates context-specific community dialogue and behavioral engagement models across rural Bangladesh to curb inappropriate antibiotic use in both human healthcare and smallholder livestock farming. Field engagement is paired with laboratory-based AMR surveillance to measure sustainable reductions in resistance pressure.",
+  "title": "Community-Led Interventions to Address Antimicrobial Resistance (AMR) in Low-Resource Settings",
+  "partner": null
+ },
+ {
+  "n": 11,
+  "heading": "Molecular Epidemiology, DNA Barcoding, and Immunoinformatics of Zoonotic Protozoa, Helminths, and Vectors",
+  "focus": "Molecular Parasitology, Vector Biology & Computational Vaccine Design",
+  "description": "Integrates conventional parasitology, multiplex PCR/qPCR, and DNA barcoding to track transmission dynamics and genetic diversity among enteric zoonotic protozoa (Cryptosporidium and Giardia in humans and cattle), aquatic fish nematodes (such as Clavinema parasiluri in Karnaphuli River sciaenids), poultry/livestock helminths, and mosquito vectors in Chattogram. Complementing wet-lab surveillance, the computational team uses structural modeling, reverse vaccinology, and molecular dynamics simulations to design multi-epitope vaccine candidates against neglected parasitic diseases such as cystic echinococcosis.",
+  "title": "Molecular Epidemiology, DNA Barcoding, and Immunoinformatics of Zoonotic Protozoa, Helminths, and Vectors",
+  "partner": null
+ },
+ {
+  "n": 12,
+  "heading": "Non-Invasive Molecular Sexing and Rapid Pathogen Screening in Avian and Aquatic Species",
+  "focus": "Applied Molecular Diagnostics & Conservation Biology",
+  "description": "Develops rapid, field-adaptable molecular workflows—including Loop-mediated Isothermal Amplification (LAMP) and conventional PCR assays—for accurate, non-invasive DNA sexing of monomorphic exotic, pet, and wild bird species, as well as early molecular detection of bacterial and parasitic pathogens in aquaculture hatcheries and commercial poultry systems.",
+  "title": "Non-Invasive Molecular Sexing and Rapid Pathogen Screening in Avian and Aquatic Species",
+  "partner": null
+ }
+]

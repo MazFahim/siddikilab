@@ -1,0 +1,117 @@
+---
+import Base from '../layouts/Base.astro';
+import { lab, about, capabilities, milestones, projects, members, media, pi } from '../data/lab';
+import pubs from '../data/publications.json';
+import { u } from '../lib/url';
+
+const featured = [1, 6, 9, 2, 8, 4].map((n) => projects.find((p) => p.n === n)!);
+---
+<Base>
+  <section class="hero">
+    <img src={u('images/campus.jpg')} alt="CVASU campus, Khulshi, Chattogram" fetchpriority="high" />
+    <div class="wrap hero-content">
+      <p class="eyebrow">Genomics Research Group · CVASU</p>
+      <h1>Genomics for One Health in Bangladesh</h1>
+      <p>We sequence pathogens, vectors and native species, then turn what we find into diagnostics, vaccine candidates and conservation tools for animal, human and environmental health.</p>
+      <div class="hero-actions">
+        <a class="btn light" href={u('research')}>Explore our research</a>
+        <a class="btn outline-light" href={u('opportunities')}>Join the lab</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>{projects.length}</b><span>Ongoing research projects</span></div>
+      <div class="stat"><b>{pubs.articles.length}+</b><span>Selected publications</span></div>
+      <div class="stat"><b>26+</b><span>Years of research & teaching</span></div>
+      <div class="stat"><b>Only</b><span>Insect (tick) cell culture facility in Bangladesh</span></div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">About the group</p>
+        <h2>From wet lab to genome, from genome to field</h2>
+        <p class="lead">{about[0]}</p>
+        <ul class="chips" style="margin:1.5rem 0">{capabilities.map((c) => <li>{c}</li>)}</ul>
+        <a class="link-arrow" href={u('about')}>More about the lab</a>
+      </div>
+      <figure style="margin:0">
+        <img class="rounded-img" src={u('images/people/aklima-akter-anny.jpg')} alt="Lab member presenting a research poster" style="aspect-ratio:1" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="eyebrow">Research</p><h2>What we're working on</h2></div>
+        <a class="link-arrow" href={u('research')}>All {projects.length} projects</a>
+      </div>
+      <div class="grid grid-3">
+        {featured.map((p) => (
+          <a class="card" href={u(`research#p${p.n}`)} style="text-decoration:none;color:inherit">
+            <p>{p.tags.map((t) => <span class="tag">{t}</span>)}</p>
+            <h3>{p.title}</h3>
+            {p.partner && <p class="muted" style="font-size:.88rem;margin:0">In collaboration with {p.partner}</p>}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">Milestones</p>
+      <h2>Highlights</h2>
+      <div class="grid grid-4" style="margin-top:1.5rem">
+        {milestones.map((m) => (
+          <div class="card milestone"><p class="yr">{m.year}</p><h3>{m.title}</h3><p class="muted" style="margin:0;font-size:.93rem">{m.text}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Principal investigator</p>
+        <h2>{pi.name}</h2>
+        <p class="lead">{pi.bio[0]}</p>
+        <a class="btn ghost" href={u('people')}>Meet the team ({members.length + 1})</a>
+      </div>
+      <img class="rounded-img" src={u(pi.photo)} alt={pi.name} style="max-width:340px;aspect-ratio:1;justify-self:center" />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="eyebrow">In the media</p><h2>News & coverage</h2></div>
+        <a class="link-arrow" href={u('news')}>All news</a>
+      </div>
+      <div class="grid grid-3">
+        {media.map((m) => (
+          <a class="card media-card" href={u(m.image)} target="_blank" rel="noopener" style="text-decoration:none;color:inherit">
+            <div class="thumb"><img src={u(m.image)} alt={`${m.outlet} article`} loading="lazy" /></div>
+            <div class="body"><p class="meta">{m.outlet} · {m.date}</p><h3 lang={m.lang}>{m.title}</h3></div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Want to work with us?</h2>
+          <p>We're looking for MS and PhD students, research assistants, summer interns and postdocs.</p>
+        </div>
+        <a class="btn light" href={u('opportunities')}>See opportunities</a>
+      </div>
+    </div>
+  </section>
+</Base>
