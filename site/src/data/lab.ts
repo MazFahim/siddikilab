@@ -4,7 +4,7 @@
 export const lab = {
   name: 'Siddiki Lab',
   longName: 'Genomics Research Group',
-  tagline: 'Genomics for One Health in Bangladesh',
+  tagline: 'Translating Genomes into Diagnostics, Vaccines, and Conservation',
   dept: 'Department of Pathology and Parasitology',
   university: 'Chattogram Veterinary and Animal Sciences University (CVASU)',
   email: 'zsiddiki@gmail.com',
